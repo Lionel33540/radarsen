@@ -6,6 +6,9 @@
     <meta name="viewport"
           content="width=device-width, user-scalable=yes, initial-scale=1.0">
 
+    <meta name="description"
+          content="Radarsen permet de découvrir des événements musicaux à Bordeaux et en Gironde selon les genres et les univers musicaux.">
+
     <?php wp_head(); ?>
 </head>
 
