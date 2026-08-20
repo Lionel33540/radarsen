@@ -6,9 +6,7 @@ Description: Thème personnalisé pour la plateforme de découverte d'événemen
 Version: 1.0
 */
 
-/* =========================
-   VARIABLES
-========================= */
+/* Variables */
 
 :root {
     --dark: #0d0d12;
@@ -29,9 +27,7 @@ Version: 1.0
 }
 
 
-/* =========================
-   BASE
-========================= */
+/* Base */
 
 * {
     box-sizing: border-box;
@@ -61,9 +57,7 @@ a {
 }
 
 
-/* =========================
-   HEADER
-========================= */
+/* Header */
 
 .header {
     position: sticky;
@@ -73,11 +67,11 @@ a {
     padding: 20px 8%;
 
     background:
-        linear-gradient(
-            90deg,
-            rgba(13, 13, 18, 0.96),
-            rgba(24, 17, 36, 0.96)
-        );
+            linear-gradient(
+                    90deg,
+                    rgba(13, 13, 18, 0.96),
+                    rgba(24, 17, 36, 0.96)
+            );
 
     border-bottom: 1px solid var(--border-dark);
     backdrop-filter: blur(12px);
@@ -117,9 +111,9 @@ a {
     height: 2px;
 
     background: linear-gradient(
-        90deg,
-        var(--violet),
-        var(--acid)
+            90deg,
+            var(--violet),
+            var(--acid)
     );
 
     transition: width 0.25s ease;
@@ -136,9 +130,7 @@ a {
 }
 
 
-/* =========================
-   HERO
-========================= */
+/* Hero */
 
 .hero {
     position: relative;
@@ -153,22 +145,22 @@ a {
     overflow: hidden;
 
     background:
-        radial-gradient(
-            circle at 80% 20%,
-            rgba(139, 92, 246, 0.30),
-            transparent 28%
-        ),
-        radial-gradient(
-            circle at 20% 80%,
-            rgba(199, 255, 74, 0.10),
-            transparent 25%
-        ),
-        linear-gradient(
-            135deg,
-            #09090d,
-            #17111f 55%,
-            #0b0b10
-        );
+            radial-gradient(
+                    circle at 80% 20%,
+                    rgba(139, 92, 246, 0.30),
+                    transparent 28%
+            ),
+            radial-gradient(
+                    circle at 20% 80%,
+                    rgba(199, 255, 74, 0.10),
+                    transparent 25%
+            ),
+            linear-gradient(
+                    135deg,
+                    #09090d,
+                    #17111f 55%,
+                    #0b0b10
+            );
 }
 
 .hero::before {
@@ -186,8 +178,8 @@ a {
     border-radius: 50%;
 
     box-shadow:
-        0 0 80px rgba(139, 92, 246, 0.18),
-        inset 0 0 70px rgba(199, 255, 74, 0.05);
+            0 0 80px rgba(139, 92, 246, 0.18),
+            inset 0 0 70px rgba(199, 255, 74, 0.05);
 }
 
 .hero::after {
@@ -216,10 +208,10 @@ a {
     letter-spacing: -3px;
 
     background: linear-gradient(
-        90deg,
-        #ffffff,
-        var(--violet-soft),
-        var(--acid)
+            90deg,
+            #ffffff,
+            var(--violet-soft),
+            var(--acid)
     );
 
     -webkit-background-clip: text;
@@ -238,19 +230,17 @@ a {
 }
 
 
-/* =========================
-   SECTION ÉVÉNEMENTS
-========================= */
+/* Section événements */
 
 .evenements {
     padding: 90px 8%;
 
     background:
-        linear-gradient(
-            180deg,
-            var(--light),
-            var(--light-soft)
-        );
+            linear-gradient(
+                    180deg,
+                    var(--light),
+                    var(--light-soft)
+            );
 
     color: var(--text-dark);
 }
@@ -263,9 +253,7 @@ a {
 }
 
 
-/* =========================
-   CARTE ÉVÉNEMENT
-========================= */
+/* Cartes événements */
 
 .evenement {
     position: relative;
@@ -276,11 +264,11 @@ a {
     overflow: hidden;
 
     background:
-        linear-gradient(
-            145deg,
-            #ffffff,
-            #f3efe8
-        );
+            linear-gradient(
+                    145deg,
+                    #ffffff,
+                    #f3efe8
+            );
 
     border: 1px solid rgba(0, 0, 0, 0.06);
     border-radius: 22px;
@@ -288,8 +276,8 @@ a {
     box-shadow: var(--shadow);
 
     transition:
-        transform 0.25s ease,
-        box-shadow 0.25s ease;
+            transform 0.25s ease,
+            box-shadow 0.25s ease;
 }
 
 .evenement::before {
@@ -303,10 +291,10 @@ a {
     height: 5px;
 
     background: linear-gradient(
-        90deg,
-        var(--violet),
-        var(--pink),
-        var(--acid)
+            90deg,
+            var(--violet),
+            var(--pink),
+            var(--acid)
     );
 }
 
@@ -314,7 +302,7 @@ a {
     transform: translateY(-8px);
 
     box-shadow:
-        0 28px 60px rgba(0, 0, 0, 0.24);
+            0 28px 60px rgba(0, 0, 0, 0.24);
 }
 
 .evenement img {
@@ -340,18 +328,18 @@ a {
     color: #55515e;
 }
 
-.evenement > a {
+.evenement > a.decouvrir {
     display: inline-block;
 
     margin: 0 24px 26px;
     padding: 11px 18px;
 
     background:
-        linear-gradient(
-            90deg,
-            var(--violet),
-            #6f44d8
-        );
+            linear-gradient(
+                    90deg,
+                    var(--violet),
+                    #6f44d8
+            );
 
     color: white;
 
@@ -360,31 +348,29 @@ a {
     font-weight: 700;
 
     transition:
-        transform 0.2s ease,
-        box-shadow 0.2s ease;
+            transform 0.2s ease,
+            box-shadow 0.2s ease;
 }
 
-.evenement > a:hover {
+.evenement > a.decouvrir:hover {
     transform: translateY(-2px);
 
     box-shadow:
-        0 8px 22px rgba(139, 92, 246, 0.35);
+            0 8px 22px rgba(139, 92, 246, 0.35);
 }
 
 
-/* =========================
-   BOUTONS WORDPRESS
-========================= */
+/* Boutons WordPress */
 
 .wp-block-button__link {
     padding: 12px 24px;
 
     background:
-        linear-gradient(
-            90deg,
-            var(--violet),
-            var(--pink)
-        );
+            linear-gradient(
+                    90deg,
+                    var(--violet),
+                    var(--pink)
+            );
 
     color: white;
 
@@ -393,31 +379,29 @@ a {
     font-weight: 700;
 
     transition:
-        transform 0.2s ease,
-        box-shadow 0.2s ease;
+            transform 0.2s ease,
+            box-shadow 0.2s ease;
 }
 
 .wp-block-button__link:hover {
     transform: translateY(-2px);
 
     box-shadow:
-        0 10px 24px rgba(139, 92, 246, 0.35);
+            0 10px 24px rgba(139, 92, 246, 0.35);
 }
 
 
-/* =========================
-   FOOTER
-========================= */
+/* Footer */
 
 footer {
     padding: 45px 8%;
 
     background:
-        linear-gradient(
-            135deg,
-            #08080b,
-            #14101b
-        );
+            linear-gradient(
+                    135deg,
+                    #08080b,
+                    #14101b
+            );
 
     color: #bcb7c7;
 
@@ -429,9 +413,7 @@ footer p {
 }
 
 
-/* =========================
-   RESPONSIVE
-========================= */
+/* Responsive */
 
 @media screen and (max-width: 768px) {
 
@@ -488,9 +470,8 @@ footer p {
     }
 }
 
-/* =========================
-   PAGES
-========================= */
+
+/* Pages */
 
 .page-content {
     min-height: 70vh;
@@ -514,20 +495,19 @@ footer p {
     max-width: 800px;
 }
 
-/* =========================
-   CONTENU INDIVIDUEL
-========================= */
+
+/* Contenu individuel */
 
 .single-content {
     min-height: 70vh;
     padding: 80px 8%;
     background:
-        radial-gradient(
-            circle at top right,
-            rgba(139, 92, 246, 0.15),
-            transparent 30%
-        ),
-        var(--dark);
+            radial-gradient(
+                    circle at top right,
+                    rgba(139, 92, 246, 0.15),
+                    transparent 30%
+            ),
+            var(--dark);
 }
 
 .single-content article {
@@ -562,9 +542,8 @@ footer p {
     color: #d8d5df;
 }
 
-/* =========================
-   ARCHIVES
-========================= */
+
+/* Archives */
 
 .archive-content {
     min-height: 70vh;
@@ -604,9 +583,8 @@ footer p {
     color: white;
 }
 
-/* =========================
-   PAGE 404
-========================= */
+
+/* Page 404 */
 
 .error-404 {
     min-height: 70vh;
@@ -638,9 +616,8 @@ footer p {
     border-radius: 20px;
 }
 
-/* =========================
-   GENRES
-========================= */
+
+/* Genres */
 
 .genres-list {
     margin-top: 40px;
@@ -662,9 +639,9 @@ footer p {
     font-weight: 600;
 
     transition:
-        background-color 0.2s ease,
-        color 0.2s ease,
-        transform 0.2s ease;
+            background-color 0.2s ease,
+            color 0.2s ease,
+            transform 0.2s ease;
 }
 
 .genres-list a:hover {
@@ -672,187 +649,183 @@ footer p {
     color: var(--text-dark);
 
     transform: translateY(-2px);
-}
-
-/* =========================
-   FINITIONS RADARSEN
-========================= */
-
-/* Cartes : occupent correctement leur colonne */
-.evenement {
-    width: 100%;
-    max-width: none;
-}
-
-/* Image légèrement plus cinématographique */
-.evenement img {
-    aspect-ratio: 16 / 10;
-}
-
-/* Titres des cartes */
-.evenement h2,
-.evenement h3 {
-    line-height: 1.15;
-}
-
-.evenement h2 a:hover,
-.evenement h3 a:hover {
-    color: var(--violet);
-}
 
 
-/* =========================
-   FICHE ÉVÉNEMENT
-========================= */
+    /* Ajustements des cartes */
 
-.single-content {
-    background:
-        radial-gradient(
-            circle at 85% 15%,
-            rgba(139, 92, 246, 0.20),
-            transparent 28%
-        ),
-        radial-gradient(
-            circle at 10% 80%,
-            rgba(199, 255, 74, 0.07),
-            transparent 25%
-        ),
-        linear-gradient(
-            145deg,
-            #0b0b10,
-            #15121c
-        );
-}
-
-.single-content article > img {
-    box-shadow:
-        0 25px 60px rgba(0, 0, 0, 0.35);
-}
-
-.single-text h2 {
-    position: relative;
-    padding-bottom: 10px;
-}
-
-.single-text h2::after {
-    content: "";
-    position: absolute;
-    left: 0;
-    bottom: 0;
-
-    width: 55px;
-    height: 3px;
-
-    background:
-        linear-gradient(
-            90deg,
-            var(--violet),
-            var(--acid)
-        );
-
-    border-radius: 10px;
-}
-
-
-/* =========================
-   GENRES SUR LES FICHES
-========================= */
-
-.event-genres {
-    margin-top: 40px;
-    padding: 20px 0;
-
-    border-top: 1px solid var(--border-dark);
-
-    color: #d8d5df;
-}
-
-.event-genres strong {
-    color: var(--text-light);
-}
-
-.event-genres a {
-    color: var(--acid);
-    font-weight: 600;
-}
-
-.event-genres a:hover {
-    color: var(--violet-soft);
-}
-
-
-/* =========================
-   COLONNES GUTENBERG
-   Festival Osmose
-========================= */
-
-.single-text .wp-block-columns {
-    margin: 35px 0;
-    gap: 20px;
-}
-
-.single-text .wp-block-column {
-    padding: 25px;
-
-    background:
-        linear-gradient(
-            145deg,
-            rgba(255, 255, 255, 0.06),
-            rgba(255, 255, 255, 0.02)
-        );
-
-    border: 1px solid rgba(255, 255, 255, 0.08);
-    border-radius: 18px;
-}
-
-
-/* =========================
-   ACCESSIBILITÉ
-========================= */
-
-a:focus-visible,
-button:focus-visible,
-.wp-block-button__link:focus-visible {
-    outline: 3px solid var(--acid);
-    outline-offset: 4px;
-}
-
-
-/* =========================
-   FOOTER
-========================= */
-
-footer {
-    text-align: center;
-}
-
-
-/* =========================
-   RESPONSIVE FINAL
-========================= */
-
-@media screen and (max-width: 768px) {
-
-    .header {
-        align-items: flex-start;
+    .evenement {
+        width: 100%;
+        max-width: none;
     }
 
-    .header-logo a {
-        font-size: 1.5rem;
+    .evenement img {
+        display: block;
+        width: 100% !important;
+        height: 280px;
+        object-fit: cover;
     }
 
-    .single-content,
-    .page-content,
-    .archive-content {
-        padding: 55px 5%;
+    .evenement h2,
+    .evenement h3 {
+        line-height: 1.15;
+    }
+
+    .evenement h2 a:hover,
+    .evenement h3 a:hover {
+        color: var(--violet);
+    }
+
+    .evenement > a:first-child {
+        display: block;
+        width: 100%;
+        height: 280px;
+        overflow: hidden;
+    }
+
+    .evenement > a:first-child img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+
+    /* Fiche événement */
+
+    .single-content {
+        background: radial-gradient(
+                circle at 85% 15%,
+                rgba(139, 92, 246, 0.20),
+                transparent 28%
+        ),
+        radial-gradient(
+                circle at 10% 80%,
+                rgba(199, 255, 74, 0.07),
+                transparent 25%
+        ),
+        linear-gradient(
+                145deg,
+                #0b0b10,
+                #15121c
+        );
     }
 
     .single-content article > img {
-        margin-bottom: 30px;
-        border-radius: 14px;
+        box-shadow: 0 25px 60px rgba(0, 0, 0, 0.35);
+    }
+
+    .single-text h2 {
+        position: relative;
+        padding-bottom: 10px;
+    }
+
+    .single-text h2::after {
+        content: "";
+        position: absolute;
+        left: 0;
+        bottom: 0;
+
+        width: 55px;
+        height: 3px;
+
+        background: linear-gradient(
+                90deg,
+                var(--violet),
+                var(--acid)
+        );
+
+        border-radius: 10px;
+    }
+
+
+    /* Genres sur les fiches */
+
+    .event-genres {
+        margin-top: 40px;
+        padding: 20px 0;
+
+        border-top: 1px solid var(--border-dark);
+
+        color: #d8d5df;
+    }
+
+    .event-genres strong {
+        color: var(--text-light);
+    }
+
+    .event-genres a {
+        color: var(--acid);
+        font-weight: 600;
+    }
+
+    .event-genres a:hover {
+        color: var(--violet-soft);
+    }
+
+
+    /* Colonnes Gutenberg - Festival Osmose */
+
+    .single-text .wp-block-columns {
+        margin: 35px 0;
+        gap: 20px;
     }
 
     .single-text .wp-block-column {
-        padding: 20px;
+        padding: 25px;
+
+        background: linear-gradient(
+                145deg,
+                rgba(255, 255, 255, 0.06),
+                rgba(255, 255, 255, 0.02)
+        );
+
+        border: 1px solid rgba(255, 255, 255, 0.08);
+        border-radius: 18px;
     }
+
+
+    /* Accessibilité */
+
+    a:focus-visible,
+    button:focus-visible,
+    .wp-block-button__link:focus-visible {
+        outline: 3px solid var(--acid);
+        outline-offset: 4px;
+    }
+
+
+    /* Footer */
+
+    footer {
+        text-align: center;
+    }
+
+
+    /* Responsive final */
+
+    @media screen and (max-width: 768px) {
+
+        .header {
+            align-items: flex-start;
+        }
+
+        .header-logo a {
+            font-size: 1.5rem;
+        }
+
+        .single-content,
+        .page-content,
+        .archive-content {
+            padding: 55px 5%;
+        }
+
+        .single-content article > img {
+            margin-bottom: 30px;
+            border-radius: 14px;
+        }
+
+        .single-text .wp-block-column {
+            padding: 20px;
+        }
+    }
+
 }

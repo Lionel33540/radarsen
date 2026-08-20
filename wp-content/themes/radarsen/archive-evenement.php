@@ -22,9 +22,7 @@
                     </a>
                 </h2>
 
-                <?php the_excerpt(); ?>
-
-                <a href="<?php the_permalink(); ?>">
+                <a class="decouvrir" href="<?php the_permalink(); ?>">
                     Découvrir
                 </a>
 

@@ -19,10 +19,10 @@ $evenementsQuery = new WP_Query([
     </section>
 
 
-<section class="evenements">
-    <h2>Événements à découvrir</h2>
+    <section class="evenements">
+        <h2>Événements à découvrir</h2>
 
-    <div class="evenements-grid">
+        <div class="evenements-grid">
 
         <?php if ($evenementsQuery->have_posts()) {
 
@@ -45,9 +45,7 @@ $evenementsQuery = new WP_Query([
                         </a>
                     </h3>
 
-                    <p><?php the_excerpt(); ?></p>
-
-                    <a href="<?php the_permalink(); ?>">
+                    <a class="decouvrir" href="<?php the_permalink(); ?>">
                         Découvrir l'événement
                     </a>
 
