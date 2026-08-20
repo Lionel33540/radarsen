@@ -87,9 +87,18 @@ Le plugin permet :
 - d'utiliser les catégories et les étiquettes avec les événements ;
 - d'utiliser un titre, du contenu, une image mise en avant et un extrait ;
 - d'utiliser le shortcode `[radarsen_events]`.
+- de proposer une API REST pour récupérer les événements.
 
 Dans le shortcode, j'utilise `WP_Query` pour récupérer les événements et les
 afficher.
+
+J'ai également ajouté une route API REST :
+
+`/wp-json/radarsen/v1/evenements`
+
+Cette route utilise la méthode GET. Elle utilise `WP_Query` pour récupérer les
+événements et les retourne au format JSON avec leur identifiant, leur titre,
+leur extrait et leur lien.
 
 
 ## 5. Les données

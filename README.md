@@ -14,6 +14,7 @@ et de les consulter selon leurs genres musicaux.
 - Shortcode pour afficher les événements
 - Site responsive
 - Thème WordPress personnalisé
+- API REST permettant de récupérer les événements au format JSON
 
 ## Organisation du projet
 
@@ -40,6 +41,18 @@ l'administration WordPress.
 
 Le plugin doit être placé dans le dossier `wp-content/plugins/` puis activé depuis
 l'administration.
+
+## API REST
+
+Le projet contient un endpoint REST permettant de récupérer la liste des événements
+au format JSON.
+
+La route utilisée est :
+
+`/wp-json/radarsen/v1/evenements`
+
+La route utilise la méthode GET et retourne pour chaque événement son identifiant,
+son titre, son extrait et son lien.
 
 ## Documentation
 
