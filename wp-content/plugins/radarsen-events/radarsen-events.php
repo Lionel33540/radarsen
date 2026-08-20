@@ -47,9 +47,8 @@ function radarsen_register_evenement()
 
 add_action('init', 'radarsen_register_evenement');
 
-// =========================
-// SHORTCODE
-// =========================
+
+// Shortcode
 
 function radarsen_events_shortcode()
 {
@@ -67,7 +66,6 @@ function radarsen_events_shortcode()
 
             $contenu .= '<div class="radarsen-event">';
             $contenu .= '<h2>' . esc_html(get_the_title()) . '</h2>';
-            $contenu .= '<p>' . esc_html(get_the_excerpt()) . '</p>';
             $contenu .= '<a href="' . esc_url(get_permalink()) . '">Découvrir</a>';
             $contenu .= '</div>';
         }
@@ -82,5 +80,47 @@ function radarsen_events_shortcode()
 }
 
 add_shortcode('radarsen_events', 'radarsen_events_shortcode');
+
+// API REST pour récupérer les événements
+
+function radarsen_register_rest_route()
+{
+    register_rest_route(
+        'radarsen/v1',
+        '/evenements',
+        array(
+            'methods' => 'GET',
+            'callback' => 'radarsen_get_evenements',
+            'permission_callback' => '__return_true'
+        )
+    );
+}
+
+add_action('rest_api_init', 'radarsen_register_rest_route');
+
+function radarsen_get_evenements()
+{
+    $evenements = new WP_Query(array(
+        'post_type' => 'evenement',
+        'posts_per_page' => -1
+    ));
+
+    $resultats = array();
+
+    while ($evenements->have_posts()) {
+        $evenements->the_post();
+
+        $resultats[] = array(
+            'id' => get_the_ID(),
+            'titre' => get_the_title(),
+            'extrait' => get_the_excerpt(),
+            'lien' => get_permalink()
+        );
+    }
+
+    wp_reset_postdata();
+
+    return $resultats;
+}
 
 
